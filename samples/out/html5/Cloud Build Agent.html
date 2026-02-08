@@ -1,0 +1,18 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html lang="en"><head><meta charset="UTF-8"><meta name="DC.rights.owner" content="(C) Copyright 2026"><meta name="copyright" content="(C) Copyright 2026"><meta name="generator" content="DITA-OT"><meta name="DC.type" content="concept"><meta name="DC.format" content="HTML5"><meta name="DC.identifier" content="Untitled"><title>Overview of Cloud Build Agent</title><link rel="stylesheet" type="text/css" href="commonltr.css"></head><body id="Untitled"><main role="main"><article role="article" aria-labelledby="ariaid-title1">
+    <h1 class="title topictitle1" id="ariaid-title1">Overview of Cloud Build Agent</h1>
+    <div class="body conbody">
+        <p class="p">Build agents (often called "Workers" in GCP) are the ephemeral virtual machine instances
+            that execute your build logic. By default, Google Cloud Build uses a managed, shared
+            pool of workers that scale automatically. These agents are isolated, secure, and
+            destroyed immediately after a build completes to ensure no data persistence between
+            jobs.</p>
+        <p class="p"></p>
+        <ul class="ul" id="Untitled__ul_nzp_3br_f3c">
+            <li class="li">Key Considerations: Choose between "Default Pools" for standard internet-access
+                builds or "Private Pools" for access to VPC-internal resources.</li>
+            <li class="li">Documentation:<a class="xref" href="https://www.google.com/search?q=https://cloud.google.com/build/docs/concepts/overview" target="_blank" rel="external noopener">Cloud Build Concepts Overview</a></li>
+        </ul>
+    </div>
+</article></main></body></html>

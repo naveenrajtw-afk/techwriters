@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map>
+   <appContext helpID="Untitled" path="Cloud%20Build%20Agent.html"/>
+   <appContext helpID="configuring_a_private_worker_pool"
+               path="configuring_a_private_worker_pool.html"/>
+   <appContext helpID="build_configuration_schema"
+               path="build_configuration_schema.html"/>
+   <appContext helpID="managing_build_artifacts" path="managing_build_artifacts.html"/>
+</map>

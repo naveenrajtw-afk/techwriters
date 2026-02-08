@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="configuring_a_private_worker_pool">
+    <title>Configuring a Private Worker Pool</title>
+    <taskbody>
+        <context>
+            <p>To run builds within a secure perimeter, you must create a Private Pool. This task
+                allows your build agents to communicate with private GitHub Enterprise instances or
+                internal databases.</p>
+            <p>
+                <ol>
+                    <li>Enable the <b>Cloud Build API</b> in your project.</li>
+                    <li>Navigate to the <b>Worker Pools</b> page in the <b>GCP Console</b>.</li>
+                    <li>Click <b>Create Private Pool</b> and define your region and machine
+                        type.</li>
+                    <li>Set up <b>VPC Peering</b> to allow the agent to reach your internal
+                        network.</li>
+                </ol>
+            </p>
+            <p>
+                <ul id="ul_rhn_jcr_f3c">
+                    <li>Key Considerations: Ensure your Service Account has the
+                        cloudbuild.workerPoolUser role.</li>
+                    <li>
+                        <p>Documentation: <xref
+                                href="https://cloud.google.com/build/docs/private-pools/create-manage-private-pools"
+                                format="html" scope="external">Creating and Managing Private
+                                Pools</xref>.</p>
+                    </li>
+                </ul>
+            </p>
+        </context>
+    </taskbody>
+</task>

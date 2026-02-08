@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="build_configuration_schema">
+    <title>Build Configuration Schema (cloudbuild.yaml)</title>
+    <shortdesc>The build agent is instructed via a YAML or JSON configuration file. This reference
+        file defines the "steps" the agent must take, the "images" it must pull, and the "args" it
+        must execute.</shortdesc>
+    <refbody>
+        <example>
+            <codeblock id="codeblock_fjj_h2r_f3c">steps:
+- name: 'gcr.io/cloud-builders/docker'
+  args: ['build', '-t', 'gcr.io/my-project/my-image', '.']
+options:
+  pool:
+    name: 'projects/my-project/locations/us-central1/workerPools/my-pool'</codeblock>
+            <ul id="ul_j32_32r_f3c">
+                <li>
+                    <p><b>Key Considerations:</b> Always specify the <codeph>options.pool</codeph>
+                        field if you are using a custom or private agent.</p>
+                </li>
+                <li>
+                    <p><b>Documentation:</b><xref
+                            href="https://cloud.google.com/build/docs/build-config-file-schema"
+                            format="html" scope="external">Build Configuration File
+                        Schema</xref></p>
+                </li>
+            </ul>
+        </example>
+    </refbody>
+</reference>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+    <title>Build Cloud Agent</title>
+    <topicref href="Cloud%20Build%20Agent.dita" navtitle="Overview of Cloud Agent Build"
+        locktitle="yes"/>
+    <topicref href="configuring_a_private_worker_pool.dita"
+        navtitle="Configuring a Private Worker Pool" locktitle="yes"/>
+    <topicref href="build_configuration_schema.dita"
+        navtitle="Build Configuration Schema (cloudbuild.yaml)" locktitle="yes"/>
+    <topicref href="managing_build_artifacts.dita" navtitle="Managing Build Artifacts"
+        locktitle="yes"/>
+</map>

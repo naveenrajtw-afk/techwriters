@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+    <meta>
+        <filters directoryPatterns="" filePatterns="\QProject 1.xpr\E" positiveFilePatterns="" showHiddenFiles="false"/>
+        <options>
+            <serialized xml:space="preserve">
+                <serializableOrderedMap>
+                    <entry>
+                        <String>enable.project.master.files.support</String>
+                        <Boolean>true</Boolean>
+                    </entry>
+                    <entry>
+                        <String>scenario.associations</String>
+                        <scenarioAssociation-array>
+                            <scenarioAssociation>
+                                <field name="url">
+                                    <String>build_agents.ditamap</String>
+                                </field>
+                                <field name="scenarioIds">
+                                    <list>
+                                        <String>6/dita/ditamap.framework/DITA Map/DITA Map PDF - based on HTML5 &amp; CSS</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioTypes">
+                                    <list>
+                                        <String>DITAMAP</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioStorageLocations">
+                                    <list>
+                                        <Byte>2</Byte>
+                                    </list>
+                                </field>
+                            </scenarioAssociation>
+                        </scenarioAssociation-array>
+                    </entry>
+                </serializableOrderedMap>
+            </serialized>
+        </options>
+    </meta>
+    <projectTree name="Project%201.xpr">
+        <folder name="concepts">
+            <file name="Cloud%20Build%20Agent.dita"/>
+        </folder>
+        <folder name="images"/>
+        <folder name="main_map.ditamap">
+            <file name="build_agents.ditamap"/>
+        </folder>
+        <folder name="references">
+            <file name="build_configuration_schema.dita"/>
+            <file name="managing_build_artifacts.dita"/>
+        </folder>
+        <folder name="tasks">
+            <file name="configuring_a_private_worker_pool.dita"/>
+        </folder>
+        <folder path="."/>
+    </projectTree>
+</project>

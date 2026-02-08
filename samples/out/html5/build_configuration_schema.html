@@ -1,0 +1,28 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html lang="en"><head><meta charset="UTF-8"><meta name="DC.rights.owner" content="(C) Copyright 2026"><meta name="copyright" content="(C) Copyright 2026"><meta name="generator" content="DITA-OT"><meta name="DC.type" content="reference"><meta name="description" content="The build agent is instructed via a YAML or JSON configuration file. This reference file defines the &#34;steps&#34; the agent must take, the &#34;images&#34; it must pull, and the &#34;args&#34; it must execute."><meta name="DC.format" content="HTML5"><meta name="DC.identifier" content="build_configuration_schema"><title>Build Configuration Schema (cloudbuild.yaml)</title><link rel="stylesheet" type="text/css" href="commonltr.css"></head><body id="build_configuration_schema"><main role="main"><article role="article" aria-labelledby="ariaid-title1">
+    <h1 class="title topictitle1" id="ariaid-title1">Build Configuration Schema (cloudbuild.yaml)</h1>
+    
+    <div class="body refbody"><p class="shortdesc">The build agent is instructed via a YAML or JSON configuration file. This reference
+        file defines the "steps" the agent must take, the "images" it must pull, and the "args" it
+        must execute.</p>
+        <div class="example">
+            <pre class="pre codeblock" id="build_configuration_schema__codeblock_fjj_h2r_f3c"><code>steps:
+- name: 'gcr.io/cloud-builders/docker'
+  args: ['build', '-t', 'gcr.io/my-project/my-image', '.']
+options:
+  pool:
+    name: 'projects/my-project/locations/us-central1/workerPools/my-pool'</code></pre>
+            <ul class="ul" id="build_configuration_schema__ul_j32_32r_f3c">
+                <li class="li">
+                    <p class="p"><strong class="ph b">Key Considerations:</strong> Always specify the <code class="ph codeph">options.pool</code>
+                        field if you are using a custom or private agent.</p>
+                </li>
+                <li class="li">
+                    <p class="p"><strong class="ph b">Documentation:</strong><a class="xref" href="https://cloud.google.com/build/docs/build-config-file-schema" target="_blank" rel="external noopener">Build Configuration File
+                        Schema</a></p>
+                </li>
+            </ul>
+        </div>
+    </div>
+</article></main></body></html>

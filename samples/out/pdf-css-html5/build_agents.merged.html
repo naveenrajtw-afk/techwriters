@@ -1,0 +1,85 @@
+<!DOCTYPE html><html xtrf="file:/C:/Users/RonavJainil/Documents/OxygenXMLAuthor/samples/build_agents.ditamap" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><meta name="copyright" content="(C) Copyright 2026"/><meta name="DC.rights.owner" content="(C) Copyright 2026"/>
+<link rel="stylesheet" type="text/css" href="file:/C:/Program%20Files/Oxygen%20XML%20Author%2028/frameworks/dita/DITA-OT/plugins/com.oxygenxml.webhelp.responsive/oxygen-webhelp/app/topic-page-print.css"/>
+<link rel="stylesheet" type="text/css" href="file:/C:/Program%20Files/Oxygen%20XML%20Author%2028/frameworks/dita/DITA-OT/plugins/com.oxygenxml.pdf.css/css/print/p-dita.css"/>
+<link rel="stylesheet" type="text/css" href="file:/C:/Program%20Files/Oxygen%20XML%20Author%2028/frameworks/dita/DITA-OT/plugins/com.oxygenxml.editlink/pdf-css.css"/>
+<link rel="stylesheet" type="text/css" href="file:/C:/Program%20Files/Oxygen%20XML%20Author%2028/frameworks/dita/DITA-OT/plugins/com.oxygenxml.webhelp.responsive/templates/oxygen/oxygen-theme.css"/>
+<link rel="stylesheet" type="text/css" href="file:/C:/Program%20Files/Oxygen%20XML%20Author%2028/frameworks/dita/DITA-OT/plugins/com.oxygenxml.webhelp.responsive/templates/oxygen/oxygen-print.css"/>
+<link rel="stylesheet" type="text/css" href="file:/C:/Program%20Files/Oxygen%20XML%20Author%2028/frameworks/dita/DITA-OT/plugins/com.oxygenxml.webhelp.responsive/templates/oxygen/notes.css"/>
+<meta name="generator" content="DITA-OT"/><meta name="DC.type" content="map"/><meta name="DC.format" content="HTML5"/><meta name="DC.language" content="en"/><title>Build Cloud Agent</title></head><body class="wh_topic_page"><div class="wh_content_area"><div class="wh_topic_body"><div class="wh_topic_content"><div xmlns:ditaarch="http://dita.oasis-open.org/architecture/2005/" cascade="merge" class="- map/map map" ditaarch:DITAArchVersion="1.3" domains="(map mapgroup-d) (topic abbrev-d) (topic delay-d) a(props deliveryTarget) (map ditavalref-d) (map glossref-d) (topic hazard-d) (topic hi-d) (topic indexing-d) (topic markup-d) (topic pr-d) (topic relmgmt-d) (topic sw-d) (topic ui-d) (topic ut-d) (topic markup-d xml-d)" specializations="@props/deliveryTarget" xml:lang="en" lang="en"><div class="- front-page/front-page front-page"><div class="- front-page/front-page-title front-page-title"><div class="- topic/title title">Build Cloud Agent</div></div></div><div class="- toc/toc toc"><div empty="true" class="- toc/title title"></div>
+    <div class="- topic/title title">Build Cloud Agent</div>
+    <div is-chapter="true" href="#unique_1" navtitle="Overview of Cloud Agent Build" type="concept" class="- map/topicref topicref"><div data-topic-id="Untitled" class="- map/topicmeta topicmeta"><div href="#unique_1" class="- topic/navtitle navtitle">Overview of Cloud Agent Build</div></div></div>
+    <div is-chapter="true" href="#unique_2" navtitle="Configuring a Private Worker Pool" type="task" class="- map/topicref topicref"><div data-topic-id="configuring_a_private_worker_pool" class="- map/topicmeta topicmeta"><div href="#unique_2" class="- topic/navtitle navtitle">Configuring a Private Worker Pool</div></div></div>
+    <div is-chapter="true" href="#unique_3" navtitle="Build Configuration Schema (cloudbuild.yaml)" type="reference" class="- map/topicref topicref"><div data-topic-id="build_configuration_schema" class="- map/topicmeta topicmeta"><div href="#unique_3" class="- topic/navtitle navtitle">Build Configuration Schema (cloudbuild.yaml)</div></div></div>
+    <div is-chapter="true" href="#unique_4" navtitle="Managing Build Artifacts" type="reference" class="- map/topicref topicref"><div data-topic-id="managing_build_artifacts" class="- map/topicmeta topicmeta"><div href="#unique_4" class="- topic/navtitle navtitle">Managing Build Artifacts</div></div></div>
+</div><article xmlns:nd="http://www.oxygenxml.com/css2fo/named-destinations" class="- topic/topic concept/concept topic concept nested0" aria-labelledby="ariaid-title1" break-before="true" is-chapter="true" id="unique_1" topicrefclass="- map/topicref " nd:nd-id="Untitled" oid="Untitled" specializations="@props/deliveryTarget">
+    <h1 class="- topic/title title topictitle1" id="ariaid-title1"><span class="- topic/ph topic/title-wrapper ph title-wrapper">Overview of Cloud Build Agent</span></h1><div class="- topic/titlealts titlealts"><div class="- topic/navtitle navtitle">Overview of Cloud Agent Build</div></div>
+    <div class="- topic/body concept/conbody body conbody">
+        <p class="- topic/p p">Build agents (often called "Workers" in GCP) are the ephemeral virtual machine instances
+            that execute your build logic. By default, Google Cloud Build uses a managed, shared
+            pool of workers that scale automatically. These agents are isolated, secure, and
+            destroyed immediately after a build completes to ensure no data persistence between
+            jobs.</p>
+        <p class="- topic/p p"></p>
+        <ul class="- topic/ul ul" id="unique_1_Connect_42_ul_nzp_3br_f3c" nd:nd-id="ul_nzp_3br_f3c"><li class="- topic/li li">Key Considerations: Choose between "Default Pools" for standard internet-access
+                builds or "Private Pools" for access to VPC-internal resources.</li><li class="- topic/li li">Documentation:<a class="- topic/xref xref" format="html" href="https://www.google.com/search?q=https://cloud.google.com/build/docs/concepts/overview" scope="external" target="_blank" rel="external noopener">Cloud Build Concepts Overview</a></li></ul>
+    </div>
+</article><article xmlns:nd="http://www.oxygenxml.com/css2fo/named-destinations" class="- topic/topic task/task topic task nested0" aria-labelledby="ariaid-title2" break-before="true" is-chapter="true" id="unique_2" topicrefclass="- map/topicref " nd:nd-id="configuring_a_private_worker_pool" oid="configuring_a_private_worker_pool" specializations="@props/deliveryTarget">
+    <h1 class="- topic/title title topictitle1" id="ariaid-title2"><span class="- topic/ph topic/title-wrapper ph title-wrapper">Configuring a Private Worker Pool</span></h1><div class="- topic/titlealts titlealts"><div class="- topic/navtitle navtitle">Configuring a Private Worker Pool</div></div>
+    <div class="- topic/body task/taskbody body taskbody">
+        <section class="- topic/section task/context section context">
+            <p class="- topic/p p">To run builds within a secure perimeter, you must create a Private Pool. This task
+                allows your build agents to communicate with private GitHub Enterprise instances or
+                internal databases.</p>
+            <div class="- topic/p p">
+                <ol class="- topic/ol ol"><li class="- topic/li li">Enable the <strong class="+ topic/ph hi-d/b ph b">Cloud Build API</strong> in your project.</li><li class="- topic/li li">Navigate to the <strong class="+ topic/ph hi-d/b ph b">Worker Pools</strong> page in the <strong class="+ topic/ph hi-d/b ph b">GCP Console</strong>.</li><li class="- topic/li li">Click <strong class="+ topic/ph hi-d/b ph b">Create Private Pool</strong> and define your region and machine
+                        type.</li><li class="- topic/li li">Set up <strong class="+ topic/ph hi-d/b ph b">VPC Peering</strong> to allow the agent to reach your internal
+                        network.</li></ol>
+            </div>
+            <div class="- topic/p p">
+                <ul class="- topic/ul ul" id="unique_2_Connect_42_ul_rhn_jcr_f3c" nd:nd-id="ul_rhn_jcr_f3c"><li class="- topic/li li">Key Considerations: Ensure your Service Account has the
+                        cloudbuild.workerPoolUser role.</li><li class="- topic/li li">
+                        <p class="- topic/p p">Documentation: <a class="- topic/xref xref" format="html" href="https://cloud.google.com/build/docs/private-pools/create-manage-private-pools" scope="external" target="_blank" rel="external noopener">Creating and Managing Private
+                                Pools</a>.</p>
+                    </li></ul>
+            </div>
+        </section>
+    </div>
+</article><article xmlns:nd="http://www.oxygenxml.com/css2fo/named-destinations" class="- topic/topic reference/reference topic reference nested0" aria-labelledby="ariaid-title3" break-before="true" is-chapter="true" id="unique_3" topicrefclass="- map/topicref " nd:nd-id="build_configuration_schema" oid="build_configuration_schema" specializations="@props/deliveryTarget">
+    <h1 class="- topic/title title topictitle1" id="ariaid-title3"><span class="- topic/ph topic/title-wrapper ph title-wrapper">Build Configuration Schema (cloudbuild.yaml)</span></h1><div class="- topic/titlealts titlealts"><div class="- topic/navtitle navtitle">Build Configuration Schema (cloudbuild.yaml)</div></div>
+    
+    <div class="- topic/body reference/refbody body refbody"><p class="- topic/shortdesc shortdesc">The build agent is instructed via a YAML or JSON configuration file. This reference
+        file defines the "steps" the agent must take, the "images" it must pull, and the "args" it
+        must execute.</p>
+        <div class="- topic/example example">
+            <pre class="+ topic/pre pr-d/codeblock pre codeblock" id="unique_3_Connect_42_codeblock_fjj_h2r_f3c" nd:nd-id="codeblock_fjj_h2r_f3c" xml:space="preserve"><code>steps:
+- name: 'gcr.io/cloud-builders/docker'
+  args: ['build', '-t', 'gcr.io/my-project/my-image', '.']
+options:
+  pool:
+    name: 'projects/my-project/locations/us-central1/workerPools/my-pool'</code></pre>
+            <ul class="- topic/ul ul" id="unique_3_Connect_42_ul_j32_32r_f3c" nd:nd-id="ul_j32_32r_f3c"><li class="- topic/li li">
+                    <p class="- topic/p p"><strong class="+ topic/ph hi-d/b ph b">Key Considerations:</strong> Always specify the <code class="+ topic/ph pr-d/codeph ph codeph">options.pool</code>
+                        field if you are using a custom or private agent.</p>
+                </li><li class="- topic/li li">
+                    <p class="- topic/p p"><strong class="+ topic/ph hi-d/b ph b">Documentation:</strong><a class="- topic/xref xref" format="html" href="https://cloud.google.com/build/docs/build-config-file-schema" scope="external" target="_blank" rel="external noopener">Build Configuration File
+                        Schema</a></p>
+                </li></ul>
+        </div>
+    </div>
+</article><article xmlns:nd="http://www.oxygenxml.com/css2fo/named-destinations" class="- topic/topic reference/reference topic reference nested0" aria-labelledby="ariaid-title4" break-before="true" is-chapter="true" id="unique_4" topicrefclass="- map/topicref " nd:nd-id="managing_build_artifacts" oid="managing_build_artifacts" specializations="@props/deliveryTarget">
+    <h1 class="- topic/title title topictitle1" id="ariaid-title4"><span class="- topic/ph topic/title-wrapper ph title-wrapper">Managing Build Artifacts</span></h1><div class="- topic/titlealts titlealts"><div class="- topic/navtitle navtitle">Managing Build Artifacts</div></div>
+    
+    <div class="- topic/body reference/refbody body refbody"><p class="- topic/shortdesc shortdesc">Once the build agent finishes its task, the resulting "images" (Docker containers) or
+        artifacts (Java JARs, etc.) must be stored. GCP uses <strong class="+ topic/ph hi-d/b ph b">Artifact Registry</strong> as the primary
+        destination for these outputs.</p>
+        <div class="- topic/example example">
+            <ul class="- topic/ul ul" id="unique_4_Connect_42_ul_fm3_ygr_f3c" nd:nd-id="ul_fm3_ygr_f3c"><li class="- topic/li li">
+                    <p class="- topic/p p">Key Considerations: Use the images: field in your config file to ensure the
+                        agent automatically pushes the successful build to the registry.</p>
+                </li><li class="- topic/li li">
+                    <p class="- topic/p p">Documentation: <a class="- topic/xref xref" format="html" href="https://cloud.google.com/build/docs/building/build-containers" scope="external" target="_blank" rel="external noopener">Storing Artifacts in Artifact
+                            Registry</a>.</p>
+                </li></ul>
+        </div>
+    </div>
+</article></div></div></div></div></body></html>

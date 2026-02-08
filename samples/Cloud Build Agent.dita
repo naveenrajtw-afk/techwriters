@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="Untitled">
+    <title>Overview of Cloud Build Agent</title>
+    <conbody>
+        <p>Build agents (often called "Workers" in GCP) are the ephemeral virtual machine instances
+            that execute your build logic. By default, Google Cloud Build uses a managed, shared
+            pool of workers that scale automatically. These agents are isolated, secure, and
+            destroyed immediately after a build completes to ensure no data persistence between
+            jobs.</p>
+        <p/>
+        <ul id="ul_nzp_3br_f3c">
+            <li>Key Considerations: Choose between "Default Pools" for standard internet-access
+                builds or "Private Pools" for access to VPC-internal resources.</li>
+            <li>Documentation:<xref
+                    href="https://www.google.com/search?q=https://cloud.google.com/build/docs/concepts/overview"
+                    format="html" scope="external">Cloud Build Concepts Overview</xref></li>
+        </ul>
+    </conbody>
+</concept>
