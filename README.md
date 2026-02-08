@@ -25,7 +25,7 @@ The **Google Maps JavaScript API** allows developers to embed interactive maps, 
 
 ## 📖 Live Documentation
 You can view the fully rendered, interactive version of this documentation on my Hashnode site:
-👉 **[]**
+👉 **[https://technicalwriter.hashnode.space/default-guide/integrating-google-maps-interactive-web-maps]**
 
 ## 🏗️ How to Use This Spec
 The `google-maps-spec.json` file in this repo is designed to be imported into any standard API tool.
